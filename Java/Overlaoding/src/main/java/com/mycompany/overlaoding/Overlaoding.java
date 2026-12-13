@@ -2,7 +2,7 @@
 package com.mycompany.overlaoding;
 
 class Helper{
-    static int Multiply(int a,int b){
+    int Multiply(int a,int b){
         return a*b;
     }
     
@@ -14,7 +14,8 @@ class Helper{
 public class Overlaoding {
 
     public static void main(String[] args) {
-        System.out.println(Helper.Multiply(2, 4));
-        System.out.println(Helper.Multiply(2.5, 4.5));
+        Helper h = new Helper();
+        System.out.println(h.Multiply(2, 4));
+        System.out.println(h.Multiply(2.5, 4.5));
     }
 }
