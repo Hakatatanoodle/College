@@ -1,8 +1,6 @@
-
-
 package com.mycompany.copy;
 
-class Copy {
+public class Copy {
     String name;
     int age;
     Copy(String name,int age){
@@ -22,6 +20,5 @@ class Copy {
         c.display();
         Copy c1 = new Copy(c);
         c1.display();
-        
     }
 }
