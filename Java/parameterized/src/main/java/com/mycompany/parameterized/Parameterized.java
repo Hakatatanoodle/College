@@ -1,16 +1,22 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
+//program to implement parameterized constructor
 
 package com.mycompany.parameterized;
 
-/**
- *
- * @author Lab-1
- */
-public class Parameterized {
 
+public class Parameterized {
+    String name;
+    int age;
+    Parameterized(String name,int age){
+        this.name = name;
+        this.age = age;
+    }
+    
+    void display(){
+        System.out.println("Name: "+name);
+        System.out.println("Age: "+age);
+    }
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Parameterized p = new Parameterized("Yochan Kulung",20);
+        p.display();
     }
 }
