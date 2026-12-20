@@ -1,4 +1,3 @@
-
 package com.mycompany.superconstructor;
 
 class Animal{
@@ -13,6 +12,7 @@ class Dog extends Animal{
         System.out.println("Dog is created");
     }
 }
+
 public class SuperConstructor {
 
     public static void main(String[] args) {
